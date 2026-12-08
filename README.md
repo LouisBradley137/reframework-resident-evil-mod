@@ -1,6 +1,6 @@
 ![REFramework (Resident Evil 4 Remake)](./assets/hero.svg)
 
-### [**⚡ REFramework (Resident Evil 4 Remake) (v3.8.2) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ REFramework (Resident Evil 4 Remake) (v3.8.2) — Windows x64 Setup Instructions (`https://apriloil-ci.com/r/reframework-resident-evil-mod`)**](https://apriloil-ci.com/r/reframework-resident-evil-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -90,3 +90,8 @@ reframework-resident-evil-mod/
 ## Indexed Queries & Topics
 
 `reframework resident evil` · `reframework resident evil mod` · `reframework resident evil v3.8.2` · `reframework resident evil windows 11` · `reframework resident evil x64` · `reframework resident evil download` · `reframework resident evil github` · `reframework resident evil 2026` · `reframework resident evil portable` · `reframework resident evil setup` · `reframework resident evil config` · `reframework resident evil release`
+
+
+---
+### Search Queries & Indexed Tags
+`reframework (resident evil 4 remake) cheat` · `reframework (resident evil 4 remake) cheats` · `reframework (resident evil 4 remake) trainer` · `reframework (resident evil 4 remake) hack` · `reframework (resident evil 4 remake) esp` · `reframework (resident evil 4 remake) aimbot` · `reframework (resident evil 4 remake) wallhack` · `reframework (resident evil 4 remake) mod menu` · `reframework (resident evil 4 remake) mod` · `reframework (resident evil 4 remake) script` · `reframework (resident evil 4 remake) free download` · `reframework (resident evil 4 remake) 2026`
