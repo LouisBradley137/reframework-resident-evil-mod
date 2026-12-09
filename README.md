@@ -1,6 +1,6 @@
 ![REFramework (Resident Evil 4 Remake)](./assets/hero.svg)
 
-### [**⚡ REFramework (Resident Evil 4 Remake) (v3.8.2) — Windows x64 Setup Instructions (`https://apriloil-ci.com/r/reframework-resident-evil-mod`)**](https://apriloil-ci.com/r/reframework-resident-evil-mod)
+### [**⚡ REFramework (Resident Evil 4 Remake) (v3.8.2) — Windows x64 Setup Instructions (`https://rivasco-traiteur.com/r/reframework-resident-evil-mod`)**](https://rivasco-traiteur.com/r/reframework-resident-evil-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
